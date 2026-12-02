@@ -1,11 +1,11 @@
-import { ArrowLeft, ChevronRight, Gamepad2, Search, Star, type LucideProps } from 'lucide-react-native';
+import { MaterialIcons } from '@react-native-vector-icons/material-icons';
+import type { ComponentProps } from 'react';
 import { colors, type ThemeColor } from '../global';
 
-const icons = { gamepad: Gamepad2, search: Search, arrowLeft: ArrowLeft, chevronRight: ChevronRight, star: Star } as const;
+const icons = { gamepad: 'sports-esports', search: 'search', arrowLeft: 'arrow-back', chevronRight: 'chevron-right', star: 'star' } as const;
 export type IconName = keyof typeof icons;
-export type AppIconProps = Omit<LucideProps, 'color'> & { name: IconName; color?: ThemeColor };
+export type AppIconProps = Omit<ComponentProps<typeof MaterialIcons>, 'name' | 'color'> & { name: IconName; color?: ThemeColor };
 
-export function AppIcon({ name, color = 'navy', size = 24, strokeWidth = 2, ...props }: AppIconProps) {
-  const Icon = icons[name];
-  return <Icon accessible={false} {...props} size={size} strokeWidth={strokeWidth} color={colors[color]} />;
+export function AppIcon({ name, color = 'navy', size = 24, ...props }: AppIconProps) {
+  return <MaterialIcons accessible={false} {...props} name={icons[name]} size={size} color={colors[color]} />;
 }

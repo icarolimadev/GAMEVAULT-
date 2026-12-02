@@ -3,6 +3,7 @@ import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 import { AppText } from './src/components';
 import { colors } from './src/global';
 import { useAppFonts } from './src/global/useAppFonts';
+import Lista from './src/pages/lista';
 
 export default function App() {
   const [fontsLoaded, fontError] = useAppFonts();
@@ -20,10 +21,7 @@ export default function App() {
   }
 
   return (
-    <View style={styles.container}>
-      <AppText>Open up App.tsx to start working on your app!</AppText>
-      <StatusBar style="auto" />
-    </View>
+    <Lista></Lista>
   );
 }
 

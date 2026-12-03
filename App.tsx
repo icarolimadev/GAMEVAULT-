@@ -3,7 +3,8 @@ import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 import { AppText } from './src/components';
 import { colors } from './src/global';
 import { useAppFonts } from './src/global/useAppFonts';
-import Lista from './src/pages/lista';
+import Lista from './src/pages/catalogo';
+import Detalhes from './src/pages/detalhes';
 
 export default function App() {
   const [fontsLoaded, fontError] = useAppFonts();
@@ -21,7 +22,7 @@ export default function App() {
   }
 
   return (
-    <Lista></Lista>
+    <Detalhes></Detalhes>
   );
 }
 

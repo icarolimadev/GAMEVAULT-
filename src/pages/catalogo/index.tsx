@@ -2,8 +2,8 @@ import React from 'react';
 
 import  {Text, TextInput, View, Image}  from 'react-native';
 import { AppIcon } from '../../components';
-import { styles } from '../styles';
-import MaterialIcons from '@react-native-vector-icons/material-icons';
+import { styles } from '../catalogo/styles';
+
 
 
 

@@ -20,6 +20,12 @@ O app apresenta um catálogo de jogos com avaliação, gênero e imagem. Ao abri
 
 > Este projeto é experimental e pode mudar conforme novos aprendizados e funcionalidades forem adicionados.
 
+### 📸 Telas do aplicativo
+
+| Catálogo de jogos | Detalhes do jogo | Descrição e plataformas |
+|:--:|:--:|:--:|
+| ![Tela do catálogo GameVault](/docs/images/gamevault-catalogo.jpeg) | ![Tela de detalhes do jogo](/docs/images/gamevault-detalhes-jogo.jpeg) | ![Descrição e plataformas do jogo](/docs/images/gamevault-detalhes-plataformas.jpeg) |
+
 ## ✨ O que já dá para fazer
 
 - Consultar uma lista de até 10 jogos mais bem avaliados pela RAWG.
